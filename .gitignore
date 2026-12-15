@@ -1,0 +1,44 @@
+# Unity / Tuanjie generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Build packages
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# IDE and solution files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity asset cache and crash reports
+sysinfo.txt
+crashlytics-build.properties
+
+# Signing secrets
+*.keystore
+*.jks
+*.p12
+*.pem
