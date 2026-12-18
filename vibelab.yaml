@@ -4,6 +4,7 @@
 app:
   # Optional: auto-filled by `add` (positive integer App ID when bound to an existing app)
   # Required, max 50 characters
+  id: "7720621225638166562"
   name: "圣诞雪屋"
   # Required, max 80 characters
   slogan: "拆开圣诞礼物，唤醒80年代复古机甲玩具"
