@@ -42,3 +42,5 @@ crashlytics-build.properties
 *.jks
 *.p12
 *.pem
+.vibelab/
+/vibelab/assets/

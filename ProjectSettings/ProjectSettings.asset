@@ -42,7 +42,7 @@ PlayerSettings:
     height: 1
   m_SplashScreenLogos: []
   m_VirtualRealitySplashScreen: {fileID: 0}
-  expectedBundleIdentifier: com.trae.christmasxr
+  expectedBundleIdentifier: com.TRAE-Community.Christmas-Snow-House
   integrityHash: 
   m_HolographicTrackingLossScreen: {fileID: 0}
   defaultScreenWidth: 1920
@@ -189,7 +189,10 @@ PlayerSettings:
   visionOSBundleVersion: 1.0
   tvOSBundleVersion: 1.0
   bundleVersion: 1.0
-  preloadedAssets: []
+  preloadedAssets:
+  - {fileID: -6173845346615741216, guid: 1d690b3efbc4d4ce6a8a1c244d602f7d, type: 2}
+  - {fileID: 11400000, guid: ce20670300c074d5c9983ab95dd87412, type: 2}
+  - {fileID: 6920909812772627662, guid: e8b62c38d4b144a82aaa06891277d7be, type: 2}
   metroInputSource: 0
   wsaTransparentSwapchain: 0
   m_HolographicPauseOnTrackingLoss: 1

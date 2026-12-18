@@ -184,7 +184,9 @@ public static class ProjectBuilder
                 typeName.Contains("OculusTouch") ||
                 typeName.Contains("HandInteraction") ||
                 typeName.Contains("HandTracking") ||
-                typeName.Contains("PalmPose");
+                typeName.Contains("PalmPose") ||
+                // PICO controller profile keeps the same APK runnable on PICO 4 / PICO 4 Ultra.
+                typeName.Contains("Pico");
 
             if (shouldEnable && !feature.enabled)
             {
