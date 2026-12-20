@@ -82,7 +82,12 @@ adb shell am start -n com.trae.christmasxr/com.unity3d.player.UnityPlayerActivit
 
 ## 当前状态与交接
 
-**最近更新：2026-12-16**
+**最近更新：2026-12-20**
+
+- **VibeLab 上架进展**：VibeLab 草稿已创建（app.id `7720621225638166562`，version.id `7720621225638182946`），首次提交（commit `34fccd1`）**Build Failed**：云端要求仓库根目录是 Unity 6 导出的完整 Android Gradle 工程，而当前仓库是 Unity 源工程。
+- **修复路线（进行中）**：迁移 Unity 6 LTS（6000.3.31f1，已免 sudo 安装在 `~/UnityEditors/6000.3.31f1/`，含 Android Build Support 与 OpenJDK 17）→ 用官方 `Export-VibeLabAndroid` 脚本导出 Gradle 工程到独立仓库 → 推送 GitHub → `pico-release-cli-cn add/commit/push` 重新提交。
+- **当前阻塞**：Unity 6 Personal 许可证未激活（旧 ULF 已过期；需 Unity Hub 客户端登录后「Add → Get a free personal license」，或命令行 `Unity.Licensing.Client --activate-ulf --username --password`）。
+- **U6 迁移副本**：`/Users/a1-6/AI Shared/repo/ChristmasSnowHouse-U6/`（ProjectVersion=6000.3.31f1，targetSdk 已提升 34→35，NDK 路径已改 27.1.12297006，JDK 指向 Unity 官方 OpenJDK 17）。
 
 - 真机验证（Quest 3，无线 ADB）：v9 版本已部署，机甲颜色（礼物色 Unlit 覆盖）、玩具出盒/悬停位置（视线下 0.40 m，向礼物侧偏移 ≤0.32 m）、抓取多轴旋转、松手自动泊车（距离 <0.45 m 或挡视线则移到下方 0.52 m/−0.38 m 处）、菜单/圣诞树视线无遮挡均按代码链路修复，**用户未再反馈问题**。
 - 最近一次构建：v9，`BUILD_RESULT: Succeeded`，APK 约 50 MB，已安装到 Quest 机台。

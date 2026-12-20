@@ -42,19 +42,19 @@ version:
   # Required, max 50 characters (e.g. "1.0.0")
   name: "1.0.0"
   # Required, max 1000 characters
-  notes: "首次发布。真机验证通过的 v9 版本：机甲玩具颜色、出盒与悬停位置、抓取多轴旋转、松手自动泊车、菜单与圣诞树视线无遮挡均已调优。"
+  notes: "参加「圣诞空间奇境」征集赛。拆开圣诞礼物，唤醒80年代复古机甲玩具！一棵悬浮的微缩圣诞树，树下六个礼物盒，注视约一秒或用手柄选中即可拆开，弹出复古机甲玩具并浮出圣诞祝福。玩具可用捏合或手柄抓取拉到眼前，多轴旋转把玩，松手自动泊车。手柄B/Y键打开菜单，可重播祝福或重新开始。纯VR沉浸体验，扁平卡通风，支持注视交互与手部追踪捏合，兼容PICO与Quest 3。"
   # Optional: contact email, max 155 bytes
   contact_email: ""
   # Optional: review notes, max 1000 characters
-  review_notes: "纯 VR 沉浸体验（OpenXR，兼容 PICO 与 Quest 3）。启动后为空场景运行时生成世界（AppBootstrap → ChristmasWorld）。注视礼物约 0.9 秒或手柄选择即可拆礼物；手柄 B/Y 打开菜单。无网络请求、无账号系统、无内购。"
+  review_notes: "参加「圣诞空间奇境」征集赛。纯 VR 沉浸体验（OpenXR，兼容 PICO 与 Quest 3）。启动后为空场景运行时生成世界（AppBootstrap → ChristmasWorld）。注视礼物约 0.9 秒或手柄选择即可拆礼物；手柄 B/Y 打开菜单。无网络请求、无账号系统、无内购。真机验证通过：拆礼物→机甲玩具弹出→抓取旋转把玩→松手泊车，全流程稳定。"
 
 build:
   # Required: https://github.com/<owner>/<repo>
-  repo_url: "https://github.com/cpufreestyle/ChristmasSnowHouse-UnityOpenXR"
+  repo_url: "https://github.com/cpufreestyle/ChristmasSnowHouse-Gradle"
   # Required: public | private
   repo_visibility: "public"
   # Optional: 40-char non-zero hex commit SHA (omit to use local git HEAD)
-  # commit_sha: ""
+  commit_sha: "b27e4a9a389c407e41857326ca9dd0220357b9bd"
   # Required: android_spatial | unity | ue | godot | custom (max 20 characters)
   tech_stack: "unity"
   # Required: Claude Code | Codex CLI | Cursor | GitHub Copilot | Trae CLI | custom (max 20 characters)
